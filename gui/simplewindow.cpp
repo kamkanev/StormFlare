@@ -327,6 +327,9 @@ void SimpleWindow::newFile(){
         int height = dialog.getHeight();
         // qDebug() << "User selected width:" << width << "height:" << height;
         canvas = Canvas(height, width, cv::Scalar(255, 255, 255));
+
+        fileName = nullptr;
+        fileLabel->setText(tr("untitled"));
     }
     //If dialog is closed / not accepted didn't do it
 
